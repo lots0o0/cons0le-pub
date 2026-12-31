@@ -23,3 +23,8 @@
 ## 旧 go2servicemode 还能用吗？
 
 旧仓库仅保留迁移说明；ServiceMode 能力已迁移到 cons0le 体系，不再依赖临时 SU / DirtyFrag。
+
+
+## Vibe Pay 赞赏会解锁功能吗？
+
+不会。Vibe Pay 赞赏仅用于支持项目，不提供会员、权益或功能解锁。赞赏页会显示安装匿名退款 ID，请截图保存，45 天内退款使用。
