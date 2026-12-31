@@ -1,0 +1,26 @@
+# Third-party notices
+
+This project uses or references the following components and licenses. License texts remain with the respective projects.
+
+- Android Open Source Project — Apache-2.0
+- AndroidX / Jetpack Compose / Kotlin / Kotlin Coroutines — Apache-2.0
+- libxposed API / Service — Apache-2.0
+- Shizuku API / Provider — Apache-2.0
+- JNA — Apache-2.0 / LGPL-2.1
+- HiddenApiBypass — Apache-2.0
+- Kyant Backdrop / Shapes — Apache-2.0
+- UniFFI — MPL-2.0
+- Rust — MIT / Apache-2.0
+- fengni-v1 — MIT / Apache-2.0
+- serde / serde_json — MIT / Apache-2.0
+- rusqlite — MIT
+- ed25519-dalek — BSD-3-Clause
+- chacha20poly1305 — Apache-2.0 / MIT
+- HKDF / SHA-2 / HMAC — MIT / Apache-2.0
+- zeroize / subtle — Apache-2.0 / BSD-3-Clause
+- base64 — MIT / Apache-2.0
+- p384 — Apache-2.0 / MIT
+- ureq / rustls — MIT / Apache-2.0 / ISC
+- Logto (internal account service when enabled) — MPL-2.0
+
+Samsung, One UI, Bixby, Galaxy, LSPosed, KernelSU, Shizuku and other names are trademarks of their respective owners. This project is not affiliated with or endorsed by those owners.

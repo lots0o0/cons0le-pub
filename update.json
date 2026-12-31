@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "latest_code": 10001,
+  "latest_version": "1.0.0",
+  "min_supported_code": 10001,
+  "min_supported_version": "1.0.0",
+  "download_url": "https://github.com/lots0o0/cons0le-pub/releases/download/v1.0.0/cons0le-1.0.0.apk",
+  "notes": "cons0le 1.0.0 正式版",
+  "issued_at": 1798689232,
+  "signature": "4f7b41a3df521272d7e19472870bd137ab21582541b1e664a46505b2915b1537f18b0105b7579a47fa0d912dd3c5104a24ce24765a0b497798b149a66ada9e0e"
+}
